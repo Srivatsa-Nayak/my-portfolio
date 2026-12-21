@@ -21,7 +21,7 @@ export const metadata = caseStudyMetadata({
   path: PATH,
   title: "SQL Visualizer case study — Srivatsa Nayak",
   description:
-    "How I built an ER-diagram editor where every change on the canvas runs as real SQL against a live database: per-file database isolation, multi-dialect import and a Spring Boot API on Azure.",
+    "How I built an ER-diagram editor where every change on the canvas runs as real SQL against a live database: per-file database isolation, multi-dialect import, and a Spring Boot API on Azure.",
 });
 
 // Facts on this page come from the project's README and test suite
@@ -47,7 +47,7 @@ const CONSTRAINTS = [
   },
   {
     title: "Dumps come from four different engines",
-    body: "MySQL, MariaDB, PostgreSQL and SQL Server each write types and keys differently — SERIAL, IDENTITY(1,1), AUTO_INCREMENT, keys added later by ALTER TABLE, GO batches, pg_dump COPY blocks.",
+    body: "MySQL, MariaDB, PostgreSQL, and SQL Server each write types and keys differently — SERIAL, IDENTITY(1,1), AUTO_INCREMENT, keys added later by ALTER TABLE, GO batches, pg_dump COPY blocks.",
   },
   {
     title: "Open files must not see each other",
@@ -74,15 +74,15 @@ const DECISIONS = [
   },
   {
     title: "Stage imports before running them",
-    body: "POST /import/analyze parses a file and creates nothing. A dialog shows each table, the inferred types, why each was chosen and real sample values, and lets the user correct them before any DDL runs.",
+    body: "POST /import/analyze parses a file and creates nothing. A dialog shows each table, the inferred types, why each was chosen, and real sample values, and lets the user correct them before any DDL runs.",
   },
 ];
 
 const RESULTS = [
-  "Imports dumps from MySQL, MariaDB, PostgreSQL and SQL Server; exports to six SQL dialects (MySQL, MariaDB, PostgreSQL, SQL Server, SQLite, ANSI), Mermaid, DBML and PNG.",
+  "Imports dumps from MySQL, MariaDB, PostgreSQL, and SQL Server; exports to six SQL dialects (MySQL, MariaDB, PostgreSQL, SQL Server, SQLite, ANSI), Mermaid, DBML, and PNG.",
   "171 backend tests across 14 JUnit 5 / MockMvc suites. Each asserts an effect, not just a status code — for example, that two workspaces with the same table name never leak rows.",
   "Path-filtered GitHub Actions deploy the API and the frontend to Azure App Service independently. Every merge bumps and tags the patch version, and the running app reports its build via GET /version.",
-  "A live demo with twelve starter templates, share links and optional accounts — everything except export and sharing works signed out.",
+  "A live demo with twelve starter templates, share links, and optional accounts — everything except export and sharing works signed out.",
 ];
 
 const TRADE_OFFS = [

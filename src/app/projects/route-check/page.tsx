@@ -68,14 +68,14 @@ const ARCHITECTURE: ArchNode[][] = [
 
 const DEPLOYMENT = [
   "Mock mode (the default in containers) answers every external API call from built-in demo data, so the whole stack runs without API keys.",
-  "Docker Compose runs the frontend, backend and MySQL as three containers; a Helm chart deploys the same stack to OpenShift or Kubernetes.",
+  "Docker Compose runs the frontend, backend, and MySQL as three containers; a Helm chart deploys the same stack to OpenShift or Kubernetes.",
   "A GitHub Actions workflow builds and publishes versioned images and the Helm chart to GitHub Container Registry.",
 ];
 
 const TRADE_OFFS = [
   "Weather is checked at the cities a route passes over, not continuously along the path between them.",
   "Safety comes down to two fixed thresholds, visibility of 1 km and wind of 20 km/h, simplified for the hackathon demo. Real operating limits depend on the aircraft and the runway, and allow far stronger wind.",
-  "The built-in demo data covers South Indian airports only (BLR, MAA, COK, HYD and a few others).",
+  "The built-in demo data covers South Indian airports only (BLR, MAA, COK, HYD, and a few others).",
 ];
 
 // Each item answers one of the trade-offs above.
@@ -101,7 +101,7 @@ export default function RouteCheckCaseStudy() {
               Team project. I owned the backend: the rerouting algorithm, the
               SQL queries behind it, and finding a weather API that returns
               conditions for each city on a selected route. Later I
-              containerised the stack and added the OpenShift deployment and CI
+              containerized the stack and added the OpenShift deployment and CI
               pipeline.
             </p>
           </div>
@@ -142,7 +142,7 @@ export default function RouteCheckCaseStudy() {
             <ArchitectureFlow
               tiers={ARCHITECTURE}
               size="lg"
-              caption="Real mode calls weatherapi.com, Amadeus, airportgap.com, RapidAPI airport-info and a flight-fuel API · mock mode uses built-in demo data"
+              caption="Real mode calls weatherapi.com, Amadeus, airportgap.com, RapidAPI airport-info, and a flight-fuel API · mock mode uses built-in demo data"
             />
           </div>
         </CaseStudySection>
@@ -161,7 +161,7 @@ export default function RouteCheckCaseStudy() {
             label="From the repository root · then open http://localhost:8080"
             lines={[
               { command: "docker compose pull", comment: "get the published images" },
-              { command: "docker compose up", comment: "frontend, backend and MySQL" },
+              { command: "docker compose up", comment: "frontend, backend, and MySQL" },
               { command: "docker compose down -v", comment: "stop and delete everything" },
             ]}
           />

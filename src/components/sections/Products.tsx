@@ -38,24 +38,26 @@ export const Products = () => {
         ))}
       </div>
 
-      <h3 className="mt-14 mb-4 text-xl font-bold">Earlier work</h3>
-      <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+      {/* Kept deliberately quiet (small, dashed, muted) so it doesn't compete
+          with the featured projects above. */}
+      <h3 className="mt-12 mb-3 strip-label">Earlier work</h3>
+      <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
         {otherProjects.map((project) => (
           <a
             key={project.href}
             href={project.href}
             target="_blank"
             rel="noopener noreferrer"
-            className="group panel flex flex-col justify-between transition-colors hover:border-ink"
+            className="group flex flex-col justify-between rounded-lg border border-dashed p-4 transition-colors hover:border-ink hover:bg-sheet"
           >
             <div>
-              <h4 className="text-lg font-semibold flex items-center gap-2">
+              <h4 className="text-base font-semibold text-ink-soft group-hover:text-ink flex items-center gap-1.5 transition-colors">
                 <span>{project.title}</span>
-                <IconArrowUpRight className="h-5 w-5 text-ink-soft group-hover:text-magenta transition-colors flex-shrink-0" />
+                <IconArrowUpRight className="h-4 w-4 group-hover:text-magenta transition-colors flex-shrink-0" />
               </h4>
-              <p className="text-base leading-relaxed text-ink-soft mt-2">{project.description}</p>
+              <p className="text-sm leading-relaxed text-ink-soft mt-1.5">{project.description}</p>
             </div>
-            <StackTags stack={project.stack} className="mt-4" />
+            <StackTags stack={project.stack} className="mt-3" />
           </a>
         ))}
       </div>

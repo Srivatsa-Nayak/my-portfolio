@@ -1,15 +1,20 @@
+import cloudframeLogo from "../../public/images/companies/cloudframe.png";
+
 export const timeline = [
   {
     company: "CloudFrame Inc.",
+    logo: cloudframeLogo,
     title: "Software Engineer",
     date: "Jul 2023 – Present",
     current: true,
     location: "Bangalore, India",
+    // Key tech for the role, shown as tags under its bullets.
+    stack: ["Java", "Spring Boot", "Spring Batch", "Kubernetes", "Splunk", "Prometheus / Grafana", "Maven"],
     summary:
-      "CloudFrame builds tooling that modernises mainframe COBOL applications into Java. As a Software Engineer, I design and build the Java/Spring Boot services behind that work — improving performance on large mainframe data sets, automating migrations, and deploying and monitoring applications on Kubernetes.",
+      "CloudFrame builds tooling that modernizes mainframe COBOL applications into Java. As a Software Engineer, I design and build the Java/Spring Boot services behind that work — improving performance on large mainframe data sets, automating migrations, and deploying and monitoring applications on Kubernetes.",
     // Titles are topics; each description leads with what was done and ends
-    // with the result. The first three are kept to one line because the hero
-    // results strip (sections/ImpactStrip.tsx) already explains them.
+    // with the result. The first three are the hero results strip's
+    // (sections/ImpactStrip.tsx) technical details.
     responsibilities: [
       {
         title: "Mainframe file comparison at scale",
@@ -29,7 +34,7 @@ export const timeline = [
       {
         title: "Kubernetes deployment and observability",
         description:
-          "Containerised a CICS-based Spring application and deployed it on Kubernetes, with Splunk for centralised logging and Prometheus/Grafana dashboards for metrics, cutting the time to track down a production issue from hours to minutes and enabling proactive incident detection.",
+          "Containerized a CICS-based Spring application and deployed it on Kubernetes, with Splunk for centralized logging and Prometheus/Grafana dashboards for metrics, cutting the time to track down a production issue from hours to minutes and enabling proactive incident detection.",
       },
       {
         title: "Self-service sandbox platform",
@@ -45,10 +50,12 @@ export const timeline = [
   },
   {
     company: "CloudFrame Inc.",
+    logo: cloudframeLogo,
     title: "Software Engineer Intern",
     date: "Feb 2023 – Jun 2023",
     current: false,
     location: "Bangalore, India",
+    stack: ["Java", "Spring Boot", "React"],
     summary:
       "Joined CloudFrame's engineering team as an intern, building backend services and internal tools that help developers work faster.",
     responsibilities: [

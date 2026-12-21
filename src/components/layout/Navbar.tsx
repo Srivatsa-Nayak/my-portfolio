@@ -73,8 +73,10 @@ export const Navbar = () => {
           </span>
           <span
             className={twMerge(
-              "font-display font-bold text-lg tracking-tight text-ink transition-opacity duration-150",
-              heroIdentityVisible ? "opacity-0" : "opacity-100"
+              "font-display font-bold text-lg tracking-tight text-ink transition-[opacity,visibility] duration-150",
+              // `invisible` as well as transparent, so the name isn't in the
+              // page text twice while the hero shows it.
+              heroIdentityVisible ? "opacity-0 invisible" : "opacity-100 visible"
             )}
             aria-hidden="true"
           >

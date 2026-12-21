@@ -19,7 +19,7 @@ export const socials = [
   },
   {
     href: "https://github.com/Srivatsa-Nayak",
-    label: "Github",
+    label: "GitHub",
     icon: IconBrandGithub,
   },
 ];

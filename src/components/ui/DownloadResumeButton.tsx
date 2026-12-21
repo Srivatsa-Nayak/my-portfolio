@@ -10,7 +10,7 @@ export const DownloadResumeButton = ({ className }: { className?: string }) => {
       className={twMerge("btn-secondary py-1.5", className)}
     >
       <IconDownload className="h-4 w-4" />
-      Résumé
+      Resume
     </a>
   );
 };
