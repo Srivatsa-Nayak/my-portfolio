@@ -75,7 +75,7 @@ export const renderCaseStudyOgImage = ({
               </div>
               <div style={{ display: "flex", flexDirection: "column" }}>
                 <div style={{ fontSize: 24, color: INK }}>Srivatsa Nayak</div>
-                <div style={{ fontSize: 19, color: INK_SOFT }}>Java Backend Engineer</div>
+                <div style={{ fontSize: 19, color: INK_SOFT }}>Software Engineer</div>
               </div>
             </div>
           </div>

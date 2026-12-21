@@ -4,26 +4,26 @@ export default function About() {
   return (
     <div className="grid gap-8 lg:grid-cols-[minmax(0,1.7fr)_minmax(0,1fr)] lg:gap-12">
       <div className="space-y-4">
-        {/* The hero and results strip already cover role, years and the
-            mainframe results, so this section adds background and evidence
-            rather than repeating them. */}
+        {/* The hero, results strip and project cards already cover years,
+            metrics and test counts, so this section covers background and
+            approach rather than repeating them. */}
         <Paragraph>
           I joined CloudFrame as an intern in February 2023, during the final
-          semester of my B.E. in Information Science, and stayed on full time.
-          Moving decades-old systems onto modern Java has been the thread
-          running through that work ever since.
+          semester of my B.E. in Information Science, and moved into a
+          full-time Software Engineer role. Since then, my work has centered on
+          modernizing decades-old mainframe workloads into resilient,
+          cloud-native Java systems.
         </Paragraph>
         <Paragraph>
-          My side projects ship with tests and CI: 171 backend tests on SQL
-          Visualizer, 86 on Resume Builder, and GitHub Actions pipelines that
-          deploy SQL Visualizer to Azure and publish Route Check&apos;s
-          containers. At work I run services on Kubernetes and OpenShift,
-          monitored with Prometheus, Grafana and Splunk.
+          I care about production readiness, whether at work on Kubernetes and
+          OpenShift with Prometheus, Grafana, and Splunk, or in my side
+          projects, which ship with automated test suites and CI/CD pipelines
+          from day one.
         </Paragraph>
         <Paragraph>
-          I&apos;m looking for a backend or full-stack role where I can keep
-          building Java services and the infrastructure that keeps them
-          running.
+          I&apos;m looking for a full-stack or backend role where I can build
+          scalable Java/Spring Boot services and the web apps on top of them,
+          and own the cloud infrastructure behind them.
         </Paragraph>
       </div>
 

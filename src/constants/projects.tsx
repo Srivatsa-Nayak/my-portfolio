@@ -20,9 +20,9 @@ export const githubProjects: Product[] = [
     description:
       "Import a .sql or .csv file and edit its schema as an entity-relationship diagram — every change on the canvas runs as real DDL/DML against a live database.",
     highlights: [
-      "Reads MySQL, MariaDB, PostgreSQL and SQL Server dumps, translating vendor types and keys into a working schema",
-      "Isolates every open file in its own database via a per-workspace DataSource, created lazily and cached",
-      "171 JUnit 5 / MockMvc tests and path-filtered GitHub Actions CI/CD deploying to Azure",
+      "Imports MySQL, MariaDB, PostgreSQL, and SQL Server dumps into a working schema",
+      "Isolates each open file in its own database via a per-workspace DataSource",
+      "171 JUnit 5 / MockMvc tests; GitHub Actions CI/CD deploys to Azure",
     ],
     href: "https://github.com/Srivatsa-Nayak/db-viewer",
     live: "https://db-viewer-ui-srivatsa.azurewebsites.net",
@@ -53,9 +53,9 @@ export const githubProjects: Product[] = [
     description:
       "A full-stack app for writing ATS-friendly resumes: a step-by-step editor with live preview, 28 templates, PDF import, and scoring against a job description.",
     highlights: [
-      "ATS scoring engine: job-description keyword extraction with aliases (k8s → Kubernetes), required vs. nice-to-have weighting and 17 structural checks",
-      "AI features use the user's own encrypted key (AES-256-GCM), fall back to a rate-limited shared key, then to an offline mode",
-      "PDF import with OCR fallback for scanned files, and export with selectable text; 86 Vitest tests, including a PDF round trip for all 28 templates",
+      "ATS scoring: job-description keyword matching (k8s → Kubernetes) plus 17 structural checks",
+      "AI features run on the user's AES-256-GCM-encrypted key, with shared-key and offline fallbacks",
+      "PDF import with OCR fallback; 86 Vitest tests, including a PDF round trip for all 28 templates",
     ],
     href: "https://github.com/Srivatsa-Nayak/resume-builder",
     live: "https://resume-builder-green-beta-85.vercel.app/",
@@ -78,7 +78,7 @@ export const githubProjects: Product[] = [
       {
         src: resumeBuilderAts,
         alt: "ATS check tab showing a resume health score of 100 with category breakdowns and a checklist",
-        caption: "ATS check — health score, job-description match and checklist",
+        caption: "ATS check — health score, job-description match, and checklist",
       },
       {
         src: resumeBuilderLanding,
@@ -87,7 +87,7 @@ export const githubProjects: Product[] = [
       },
       {
         src: resumeBuilderTemplates,
-        alt: "Template gallery with search, category filters and resume template previews",
+        alt: "Template gallery with search, category filters, and resume template previews",
         caption: "Template gallery — 28 templates with search and filters",
       },
       {
@@ -103,9 +103,9 @@ export const githubProjects: Product[] = [
     description:
       "Checks wind and visibility at every stop on a flight route, returns a go / hold / reroute / divert verdict, and finds the shortest safe alternate with Dijkstra's algorithm.",
     highlights: [
-      "Express REST API aggregating weather, airport and fuel-burn data from five external services",
-      "Containerised frontend, backend and MySQL; Helm chart deploys the stack to OpenShift",
-      "GitHub Actions pipeline publishes versioned images and the Helm chart to GHCR",
+      "Express API combining weather, airport, and fuel-burn data from five services",
+      "Containerized stack deployed to OpenShift with a Helm chart",
+      "GitHub Actions publishes versioned images and the chart to GHCR",
     ],
     href: "https://github.com/Srivatsa-Nayak/Aerothon-6.0",
     caseStudy: "/projects/route-check",
@@ -119,7 +119,7 @@ export const githubProjects: Product[] = [
       ],
     ],
     // No hosted demo by design: visitors run it locally (see the case study).
-    hosting: "No hosted demo · runs locally with Docker Compose, or on OpenShift via Helm",
+    hosting: "Self-hosted · runs via Docker Compose or on OpenShift (Helm)",
     images: [
       {
         src: routeCheckVerdict,
@@ -135,13 +135,13 @@ export const githubProjects: Product[] = [
   },
   {
     title: "Blog Platform",
-    tagline: "Secure Spring Boot REST API with a Next.js frontend",
+    tagline: "Stateless JWT-secured Spring Boot REST API with a Next.js frontend",
     description:
       "A blogging platform whose Spring Boot REST API is secured with stateless JWT and role-based access, documented with OpenAPI, and served through a Next.js frontend.",
     highlights: [
-      "Versioned /api/v1 endpoints with pagination, sorting, Bean Validation and consistent error responses",
-      "Spring Security + JWT with ROLE_USER / ROLE_ADMIN authorisation enforced per endpoint",
-      "Runs on embedded H2 out of the box, or MySQL via Spring profiles and Docker Compose",
+      "Versioned /api/v1 endpoints with paging, sorting, and Bean Validation",
+      "Per-endpoint ROLE_USER / ROLE_ADMIN authorization with Spring Security + JWT",
+      "Runs on embedded H2, or MySQL via Spring profiles and Docker Compose",
     ],
     href: "https://github.com/Srivatsa-Nayak/springboot-restful-webservices",
     stack: ["Java", "Spring Boot", "Spring Security", "JPA / Hibernate", "MySQL", "Next.js"],
@@ -155,7 +155,7 @@ export const githubProjects: Product[] = [
       {
         src: blogPlatformHome,
         alt: "Blog Platform home page listing posts with category filters and sorting",
-        caption: "Home — posts with category filter, sorting and paging",
+        caption: "Home — posts with category filter, sorting, and paging",
       },
       {
         src: blogPlatformApi,

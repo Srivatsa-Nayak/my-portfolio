@@ -6,7 +6,7 @@ import { ImageResponse } from "next/server";
 // bundled font on Windows, so `next build` breaks locally without this.
 export const runtime = "edge";
 export const alt =
-  "Srivatsa Nayak — I build Java backends that bring mainframe workloads into the cloud.";
+  "Srivatsa Nayak — I'm a Software Engineer who builds full-stack applications.";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
@@ -82,8 +82,8 @@ export default function OpengraphImage() {
                 letterSpacing: -1,
               }}
             >
-              I build Java backends that bring mainframe workloads into the
-              cloud.
+              I&apos;m a Software Engineer who builds full-stack
+              applications.
             </div>
 
             <div
@@ -96,7 +96,7 @@ export default function OpengraphImage() {
               }}
             >
               <div style={{ display: "flex" }}>
-                Java Backend Engineer · Spring Boot · Kubernetes
+                Java · Spring Boot · React · Kubernetes
               </div>
               <div
                 style={{
@@ -115,7 +115,7 @@ export default function OpengraphImage() {
                     background: GO,
                   }}
                 />
-                Open to backend roles
+                Open to full-stack roles
               </div>
             </div>
           </div>

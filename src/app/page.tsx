@@ -32,7 +32,7 @@ const personJsonLd = {
     addressLocality: "Bangalore",
     addressCountry: "IN",
   },
-  knowsAbout: ["Java", "Spring Boot", "Microservices", "Kubernetes", "Mainframe modernisation"],
+  knowsAbout: ["Java", "Spring Boot", "React", "Next.js", "Microservices", "Kubernetes", "Mainframe modernization"],
   sameAs: socials.map((link) => link.href),
 };
 
@@ -73,18 +73,23 @@ export default function Home() {
             </p>
           </div>
           <Heading className="mt-6 max-w-3xl text-3xl sm:text-4xl lg:text-5xl">
-            I build Java backends that bring mainframe workloads into the cloud.
+            I&apos;m a Software Engineer who builds full-stack applications.
           </Heading>
           <Paragraph className="mt-5 text-lg">
-            Software engineer at CloudFrame with 3+ years in{" "}
-            <Highlight>Java and Spring Boot</Highlight>. I build microservices
-            and the CI/CD, container and monitoring setup that keeps them
-            running.
+            Currently at CloudFrame, with{" "}
+            <Highlight>nearly 4 years of experience</Highlight>. I design
+            high-throughput microservices, the web apps on top of them, and the
+            CI/CD and observability pipelines that keep them reliable in
+            production.
           </Paragraph>
           <p className="mt-4 flex flex-wrap items-center gap-x-3 gap-y-1 font-display text-sm">
             <span className="flex items-center gap-2 font-semibold text-go">
-              <span className="h-2.5 w-2.5 rounded-full bg-go" aria-hidden="true" />
-              Open to backend and full-stack roles
+              {/* Pulsing "available" dot; the pulse is skipped for reduced motion. */}
+              <span className="relative flex h-2.5 w-2.5" aria-hidden="true">
+                <span className="absolute inline-flex h-full w-full rounded-full bg-go opacity-60 motion-safe:animate-ping" />
+                <span className="relative inline-flex h-2.5 w-2.5 rounded-full bg-go" />
+              </span>
+              Open to full-stack and backend roles
             </span>
             {/* On phones this wraps to its own line, so the separator is dropped. */}
             <span className="text-ink-soft">
@@ -101,6 +106,21 @@ export default function Home() {
             <a href="#contact" className="btn-secondary px-3 py-3 text-sm sm:px-5 sm:text-base">
               Get in touch
             </a>
+            {/* GitHub and LinkedIn right by the CTAs: what recruiters look for first. */}
+            <div className="col-span-2 flex items-center gap-2 sm:ml-2">
+              {socials.map((link) => (
+                <a
+                  key={link.href}
+                  href={link.href}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label={link.label}
+                  className="flex h-11 w-11 items-center justify-center rounded-md border text-ink-soft hover:border-ink hover:text-ink transition-colors"
+                >
+                  <link.icon className="h-5 w-5" />
+                </a>
+              ))}
+            </div>
           </div>
 
           <div className="mt-10">
@@ -130,7 +150,7 @@ export default function Home() {
         <section id="contact" className="border-t pt-16">
           <SectionHeader
             title="Contact Me"
-            intro="I'm open to backend and full-stack roles. Send a message below and I usually reply within two days."
+            intro="Open to full-stack and backend roles. Drop a message below — I typically respond within 24–48 hours."
           />
           <Contact />
         </section>

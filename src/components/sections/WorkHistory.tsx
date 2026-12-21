@@ -1,5 +1,6 @@
 import { timeline } from "@/constants/timeline";
 import React from "react";
+import Image from "next/image";
 import { IconMapPin } from "@tabler/icons-react";
 import { twMerge } from "tailwind-merge";
 import { ShowMore } from "@/components/ui/ShowMore";
@@ -67,8 +68,13 @@ export const WorkHistory = ({ className }: { className?: string }) => {
           <div className="panel">
             <div className="flex flex-wrap items-baseline justify-between gap-x-6 gap-y-1">
               <div>
-                <p className="strip-label">{item.company}</p>
-                <h3 className="text-2xl font-bold mt-0.5">{item.title}</h3>
+                {/* Company wordmark (from cloudframe.com); alt text keeps the name for screen readers. */}
+                <Image
+                  src={item.logo}
+                  alt={item.company}
+                  className="h-6 w-auto"
+                />
+                <h3 className="text-2xl font-bold mt-2">{item.title}</h3>
               </div>
               <div className="flex flex-col sm:items-end gap-0.5 text-sm text-ink-soft num">
                 <span className="flex items-center gap-2 font-display font-semibold text-sm text-ink">
@@ -98,6 +104,7 @@ export const WorkHistory = ({ className }: { className?: string }) => {
               {item.responsibilities.length > VISIBLE_BULLETS && (
                 <ShowMore
                   count={item.responsibilities.length - VISIBLE_BULLETS}
+                  noun="achievements"
                   listClassName={twMerge(LIST_CLASS, "mt-3")}
                 >
                   {item.responsibilities.slice(VISIBLE_BULLETS).map((responsibility) => (
@@ -106,6 +113,15 @@ export const WorkHistory = ({ className }: { className?: string }) => {
                 </ShowMore>
               )}
             </div>
+
+            {/* Stack keywords for recruiters scanning for specific tech. */}
+            <ul className="mt-5 flex flex-wrap gap-2 m-0 p-0 list-none" aria-label="Technologies used">
+              {item.stack.map((tech) => (
+                <li key={tech} className="chip">
+                  {tech}
+                </li>
+              ))}
+            </ul>
           </div>
         </li>
       ))}

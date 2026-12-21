@@ -1,26 +1,23 @@
 import React from "react";
 import { IconArrowDown } from "@tabler/icons-react";
 
-// Each result reads on its own: the number and what it measures, then what I
-// did to get it, in plain words. The full bullets are in constants/timeline.tsx.
+// Each result is the number, what it measures, and a one-line summary; the
+// full story is in the Experience section (constants/timeline.tsx).
 const IMPACT = [
   {
     value: "95%",
     metric: "less memory",
-    context:
-      "I built a tool that compares multi-GB mainframe files page by page instead of loading them whole, so comparisons that used to time out now finish.",
+    context: "Streamed multi-GB mainframe file comparisons page by page, eliminating timeouts.",
   },
   {
     value: "35%",
-    metric: "more throughput",
-    context:
-      "I re-architected mainframe (VSAM) file processing from single- to multi-threaded, so independent requests run in parallel.",
+    metric: "higher throughput",
+    context: "Re-architected VSAM file processing from single- to multi-threaded execution.",
   },
   {
     value: "60%",
-    metric: "less manual work",
-    context:
-      "I designed a Spring Boot tool that automates moving Spring Batch jobs to microservices, and applied it to 10+ jobs.",
+    metric: "less manual effort",
+    context: "Automated migrating 10+ Spring Batch jobs into Spring Boot microservices.",
   },
 ];
 
@@ -37,7 +34,7 @@ export const ImpactStrip = () => {
           href="#experience"
           className="inline-flex items-center gap-1 font-display font-semibold text-sm text-chart hover:text-ink transition-colors"
         >
-          Details in Experience
+          See technical details
           <IconArrowDown className="h-4 w-4" aria-hidden="true" />
         </a>
       </div>

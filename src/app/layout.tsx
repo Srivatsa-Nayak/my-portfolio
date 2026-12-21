@@ -35,9 +35,9 @@ const plexSans = localFont({
 
 // Matches the hero positioning; shown as the browser tab title, in search
 // results and on social link previews.
-const TITLE = "Srivatsa Nayak — Java Backend Engineer";
+const TITLE = "Srivatsa Nayak — Software Engineer";
 const DESCRIPTION =
-  "I build Java backends that bring mainframe workloads into the cloud: Spring Boot microservices, Kubernetes and CI/CD. Software engineer at CloudFrame, Bangalore.";
+  "Software Engineer at CloudFrame, Bangalore, building full-stack applications: Spring Boot microservices, React and Next.js front ends, Kubernetes, and CI/CD.";
 
 // The preview image itself comes from `opengraph-image.tsx`; Next.js adds the
 // og:image tags, and X/Twitter falls back to og:image for the large card.
@@ -51,7 +51,7 @@ export const metadata: Metadata = {
     siteName: "Srivatsa Nayak",
     title: TITLE,
     description: DESCRIPTION,
-    locale: "en_GB",
+    locale: "en_US",
   },
   twitter: {
     card: "summary_large_image",
